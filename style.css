@@ -1,0 +1,333 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body button:hover{
+    background-color: violet;
+}
+.inter-font {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+}
+nav{
+    max-width: 1360px;
+    margin: 0 auto;
+}
+
+.btn{
+    width: 164px;
+    height: 46px;
+    border: none;
+    border-radius: 4px;
+    background-color: #469165;
+    font-size: 16px;
+    font-weight: 500 ;
+    color: white;
+    cursor: pointer;
+}
+.logo-navbar img{
+    max-width: 139px;
+}
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    padding: 34px 120px;
+    align-items: center;
+    
+}
+
+nav .menu li{
+    list-style: none;
+    
+}
+
+nav .menu a{
+    text-decoration: none;
+    color: #000000;
+}
+nav .menu{
+    display: flex;
+    gap: 32px;
+    font-size: 16px;
+    font-weight: 500 ;
+    color: #000000;
+    
+}
+
+#banner{
+    max-width: 1600px;
+    height: 675px;
+    background-image: url("./assets/hero-bg.png");
+    background-size: cover;
+}
+
+#banner .banner-content{
+    max-width: 1360px;
+    height: 380px;
+    padding: 115px 120px 180px;
+    text-align: center;
+}
+
+#banner .banner-heading button{
+    width: 230px;
+    height: 35px;
+    margin-bottom: 16px;
+    color: #30B868;
+    font-weight: 500;
+    font-size: 16px;
+    border-radius: 1000px;
+    border: none;
+    cursor: pointer;
+}
+
+#banner .banner-heading .white-clr{
+    font-size: 72px;
+    font-weight: bold;
+    line-height: 84px;
+    color: white;
+}
+#banner .banner-heading .black-clr{
+    font-size: 72px;
+    font-weight: bold;
+    line-height: 84px;
+    color: #30B868;
+    margin-bottom: 16px;
+}
+
+#banner .banner-heading p{
+    color: white;
+    font-size: 18px;
+    line-height: 24px;
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+
+#banner .buttons .btn-1{
+    width: 250px;
+    height: 52px;
+    background-color: #469165;
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-right: 16px;
+   
+}
+
+#banner .buttons .btn-2{
+    width: 170px;
+    height: 52px;
+    background:transparent;
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    border: 1px solid white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+#notes-section{
+    text-align: center;
+}
+
+#notes-section .notes-heading h1{
+    font-size: 48px;
+    font-weight: bold;
+    margin-top: 116px;
+    margin-bottom: 16px;
+    color: #001931;
+}
+
+#notes-section .notes-heading p{
+    font-size: 16px;
+    line-height: 20px;
+    margin-bottom: 44px;
+    color: #627382;
+}
+
+#notes-section .card-container{
+    /* width: 1360px; */
+    margin: 0 auto;
+    margin: 0 120px;
+    display: flex;
+    gap: 24px;
+    cursor: pointer;
+}
+
+#notes-section .card-container .card{
+    width: 322px;
+    /* border: 1px solid black; */
+    box-shadow: 0px 0px 8px 0px rgba(0, 0, 0, 0.06);
+}
+
+.card-container .card .circle{
+    width: 60px;
+    height: 60px;
+    background-color: #F95555;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.card .card-circle{
+    padding: 65px 100px 16px;
+}
+
+.card .card-info h4{
+    font-size: 24px;
+    font-weight: 600;
+    padding-bottom: 16px;
+}
+
+.card .card-info p{
+    font-size: 16px;
+    line-height: 20px;
+    padding-bottom: 60px;
+    color: #627382;
+}
+
+#brain-section .brain-container{
+    margin: 0 auto;
+    display: flex;
+    gap: 60px;
+    margin: 120px;
+}
+
+.brain-container .brain-info h6{
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 20px;
+    color: #469165;
+    padding-bottom: 16px;
+}
+
+.brain-container .brain-info h2{
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 16px;
+    color: #001931;
+}
+
+.brain-container .brain-info p{
+    font-size: 16px;
+    line-height: 20px;
+    padding-bottom: 40px;
+    color: #627382;
+}
+
+.brain-container .brain-info .checking{
+    display: flex;
+}
+
+
+
+.brain-info .checking .checking-p{
+    font-size: 16px;
+    line-height: 20px;
+    color: #001931;
+}
+
+#access-section .access-container{
+    text-align: center;
+    margin: 0 120px 120px;
+    background-color: #F7F6F2;
+}
+
+#access-section .access-container h2{
+    font-size: 40px;
+    font-weight: bold;
+    padding-top: 80px;
+    color: #001931;
+}
+
+#access-section .access-container p{
+    font-size: 16px;
+    line-height: 20px;
+    padding: 16px;
+    color: #627382;
+
+}
+
+.access-container button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-left: 530px;
+}
+
+.access-container .access-p{
+    padding-bottom: 64px; 
+}
+
+#footer-container{
+    width: 100%;
+    height: 348px;
+    background-color: #001931;
+}
+ 
+#footer-container .footer-items{
+    padding-left: 120px;
+    padding-top: 120px;
+    display: flex;
+    gap: 800px;
+}
+
+#footer-container .links h5{
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 28px;
+    color: white;
+}
+
+#footer-container .links .link-circle{
+    width: 20px;
+    height: 20px;
+    background-color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+#footer-container .links .link-imgs{
+    display: flex;
+    gap: 16px;
+    padding-top: 20px;
+}
+
+#footer-container .copyrights{
+    text-align: center;
+    color: white;
+    width: 100%;
+    margin-top: 100px;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
